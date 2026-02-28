@@ -1,0 +1,211 @@
+/* =============================================
+   TO-DO LIST — Teal Theme
+   ============================================= */
+
+.todo-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.75rem 1.5rem 1.5rem;
+    overflow-y: auto;
+}
+
+.todo-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.todo-progress-text {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.todo-progress-bar {
+    height: 4px;
+    background: var(--border-color);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.todo-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--teal-mid), var(--green));
+    border-radius: 2px;
+    transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.todo-add-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.todo-input {
+    flex: 1;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 12px;
+    padding: 0.65rem 1rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: var(--input-text);
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.todo-input::placeholder {
+    color: var(--input-placeholder);
+}
+
+.todo-input:focus {
+    border-color: var(--input-focus-border);
+    box-shadow: 0 0 0 3px var(--input-focus-shadow);
+}
+
+.todo-add-btn {
+    background: linear-gradient(135deg, var(--teal-mid), var(--teal-dark));
+    border: none;
+    border-radius: 12px;
+    width: 42px;
+    height: 42px;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: white;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: opacity 0.2s, transform 0.15s;
+    box-shadow: 0 4px 12px var(--teal-shadow);
+}
+
+.todo-add-btn:hover {
+    opacity: 0.88;
+    transform: scale(1.06);
+}
+
+.todo-loading {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.todo-empty {
+    text-align: center;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.todo-empty span {
+    font-size: 2rem;
+    opacity: 0.5;
+}
+
+.todo-empty p {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 0.6rem 0.75rem;
+    transition: background 0.2s, border-color 0.2s;
+    animation: slideIn 0.25s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.todo-item:hover {
+    background: var(--teal-subtle);
+    border-color: var(--teal-border);
+}
+
+.todo-done {
+    opacity: 0.5;
+}
+
+.todo-check {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border-radius: 6px;
+    border: 2px solid var(--teal-border);
+    background: transparent;
+    color: var(--teal-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.todo-done .todo-check {
+    background: var(--teal-subtle);
+    border-color: var(--teal-mid);
+}
+
+.todo-check:hover {
+    background: var(--teal-subtle);
+}
+
+.todo-text {
+    flex: 1;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    transition: text-decoration 0.2s;
+}
+
+.todo-done .todo-text {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.todo-delete {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 0.2rem;
+    transition: color 0.2s;
+    flex-shrink: 0;
+}
+
+.todo-delete:hover {
+    color: var(--red);
+}

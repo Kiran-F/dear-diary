@@ -1,0 +1,334 @@
+/* =============================================
+   LANDING PAGE STYLES — Teal Theme
+   ============================================= */
+
+.landing {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ---- Navbar ---- */
+.landing-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 64px;
+    background: var(--nav-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.landing-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.landing-brand-icon {
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 10px rgba(20, 184, 166, 0.5));
+}
+
+.landing-brand-name {
+    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-mid) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.landing-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Theme toggle */
+.theme-toggle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--surface);
+    font-size: 1.05rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.theme-toggle:hover {
+    background: var(--teal-subtle);
+    border-color: var(--teal-mid);
+    transform: rotate(20deg) scale(1.08);
+}
+
+/* Nav Links */
+.nav-link-login {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 0.45rem 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--surface);
+    transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.nav-link-login:hover {
+    color: var(--teal-light);
+    border-color: var(--teal-mid);
+    background: var(--teal-subtle);
+}
+
+.nav-link-signup {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--btn-text);
+    text-decoration: none;
+    padding: 0.45rem 1.25rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--teal-mid), var(--teal-dark));
+    box-shadow: 0 3px 14px var(--teal-shadow);
+    transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-link-signup:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 20px var(--teal-shadow);
+}
+
+/* ---- Hero Section ---- */
+.landing-hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 1.5rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-glow {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(80px);
+    opacity: 0.25;
+}
+
+.hero-glow-1 {
+    width: 500px;
+    height: 500px;
+    background: var(--teal-mid);
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.hero-glow-2 {
+    width: 300px;
+    height: 300px;
+    background: var(--teal-light);
+    bottom: 100px;
+    right: 5%;
+    opacity: 0.12;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+}
+
+.hero-badge {
+    display: inline-block;
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--teal-light);
+    background: var(--teal-subtle);
+    border: 1px solid var(--teal-border);
+    border-radius: 100px;
+    padding: 0.3rem 1rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.03em;
+}
+
+.hero-title {
+    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--text-primary);
+    margin-bottom: 1.25rem;
+}
+
+.hero-title-accent {
+    background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-mid) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+}
+
+.cta-primary {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--btn-text);
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--teal-light), var(--teal-dark));
+    box-shadow: 0 5px 22px var(--teal-shadow);
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.cta-primary:hover {
+    opacity: 0.92;
+    transform: translateY(-2px);
+}
+
+.cta-secondary {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--teal-light);
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 14px;
+    border: 1px solid var(--teal-border);
+    background: var(--teal-subtle);
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.cta-secondary:hover {
+    background: var(--teal-subtle-hover);
+    border-color: var(--teal-mid);
+    transform: translateY(-2px);
+}
+
+/* ---- Feature Grid ---- */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 900px;
+    position: relative;
+    z-index: 1;
+}
+
+.feature-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 1.75rem 1.5rem;
+    text-align: left;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.feature-card:hover {
+    border-color: var(--teal-border);
+    background: var(--card-bg-hover);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(20, 184, 166, 0.1);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.85rem;
+}
+
+.feature-card h3 {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ---- Footer ---- */
+.landing-footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 600px) {
+    .landing-nav {
+        padding: 0 1rem;
+    }
+
+    .landing-brand-name {
+        font-size: 1.1rem;
+    }
+
+    .nav-link-login {
+        display: none;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-primary,
+    .cta-secondary {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}

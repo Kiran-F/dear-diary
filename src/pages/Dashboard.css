@@ -1,0 +1,263 @@
+/* =============================================
+   DASHBOARD STYLES — Teal Theme
+   ============================================= */
+
+.dashboard {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ---- Header ---- */
+.dash-header {
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    background: var(--nav-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-shrink: 0;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.dash-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dash-brand-icon {
+    font-size: 1.3rem;
+    filter: drop-shadow(0 0 8px rgba(20, 184, 166, 0.4));
+}
+
+.dash-brand-name {
+    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dash-header-right {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+/* Theme toggle in header */
+.dash-theme-toggle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--surface);
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    flex-shrink: 0;
+}
+
+.dash-theme-toggle:hover {
+    background: var(--teal-subtle);
+    border-color: var(--teal-border);
+    transform: rotate(20deg) scale(1.1);
+}
+
+.dash-user {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    background: var(--surface);
+    transition: background 0.2s, border-color 0.2s;
+    position: relative;
+    user-select: none;
+}
+
+.dash-user:hover {
+    background: var(--teal-subtle);
+    border-color: var(--teal-border);
+}
+
+.dash-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal-light), var(--teal-dark));
+    color: #ffffff;
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dash-username {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dash-chevron {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+}
+
+.dash-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 0.75rem;
+    min-width: 200px;
+    z-index: 200;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    animation: slideDown 0.2s ease;
+}
+
+.dash-menu-email {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    padding: 0.3rem 0.5rem 0.6rem;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 0.5rem;
+    word-break: break-all;
+}
+
+.dash-logout {
+    width: 100%;
+    background: rgba(248, 113, 113, 0.08);
+    border: 1px solid rgba(248, 113, 113, 0.18);
+    border-radius: 10px;
+    padding: 0.55rem 0.75rem;
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.875rem;
+    color: var(--red);
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s;
+}
+
+.dash-logout:hover {
+    background: rgba(248, 113, 113, 0.15);
+}
+
+/* ---- Main Layout ---- */
+.dash-main {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    height: calc(100vh - 58px);
+}
+
+.dash-sidebar {
+    width: 30%;
+    min-width: 260px;
+    max-width: 340px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow-y: auto;
+    border-right: 1px solid var(--border-color);
+    transition: border-color 0.3s;
+}
+
+.dash-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* ---- Legend ---- */
+.dash-legend {
+    display: flex;
+    gap: 1rem;
+    padding: 0.25rem 0;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.legend-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: block;
+}
+
+.diary-legend {
+    background: var(--teal-mid);
+    box-shadow: 0 0 5px var(--teal-shadow);
+}
+
+.todo-legend {
+    background: var(--green);
+    box-shadow: 0 0 5px rgba(52, 211, 153, 0.5);
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 768px) {
+    .dash-main {
+        flex-direction: column;
+        height: auto;
+        overflow: visible;
+    }
+
+    .dash-sidebar {
+        width: 100%;
+        max-width: 100%;
+        min-width: unset;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 1rem;
+    }
+
+    .dash-panel {
+        height: 100vh;
+        min-height: 70vh;
+    }
+
+    .dash-username {
+        display: none;
+    }
+
+    .dash-chevron {
+        display: none;
+    }
+}

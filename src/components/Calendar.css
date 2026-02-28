@@ -1,0 +1,157 @@
+/* =============================================
+   CALENDAR — Teal Theme
+   ============================================= */
+
+.calendar {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 1.25rem;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: background 0.3s, border-color 0.3s;
+    width: 100%;
+}
+
+.cal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.cal-month-label {
+    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cal-nav {
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, transform 0.15s;
+    line-height: 1;
+}
+
+.cal-nav:hover {
+    background: var(--teal-subtle);
+    color: var(--teal-light);
+    border-color: var(--teal-border);
+    transform: scale(1.07);
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+}
+
+.cal-day-name {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-align: center;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.3rem 0 0.5rem;
+}
+
+.cal-cell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.cal-empty {
+    cursor: default;
+    background: none;
+}
+
+.cal-day {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 0;
+    gap: 2px;
+}
+
+.cal-day:hover {
+    background: var(--surface);
+    border-color: var(--border-color);
+}
+
+.cal-day-num {
+    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.cal-today .cal-day-num {
+    color: var(--teal-light);
+    font-weight: 700;
+}
+
+.cal-today {
+    border-color: var(--teal-border) !important;
+    background: var(--teal-subtle) !important;
+}
+
+.cal-selected {
+    background: var(--teal-subtle) !important;
+    border-color: var(--teal-mid) !important;
+    box-shadow: 0 0 0 1px var(--teal-border);
+}
+
+.cal-selected .cal-day-num {
+    color: var(--teal-light);
+    font-weight: 700;
+}
+
+.cal-has-diary {
+    background: var(--teal-subtle);
+}
+
+.cal-dots {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    min-height: 6px;
+}
+
+.cal-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    display: block;
+}
+
+.cal-dot-diary {
+    background: var(--teal-mid);
+    box-shadow: 0 0 4px var(--teal-shadow);
+}
+
+.cal-dot-todo {
+    background: var(--green);
+    box-shadow: 0 0 4px rgba(52, 211, 153, 0.6);
+}

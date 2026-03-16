@@ -41,7 +41,7 @@
 }
 
 .dash-brand-name {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: 1.1rem;
     font-weight: 600;
     background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
@@ -103,7 +103,7 @@
     border-radius: 50%;
     background: linear-gradient(135deg, var(--teal-light), var(--teal-dark));
     color: #ffffff;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.8rem;
     font-weight: 700;
     display: flex;
@@ -112,7 +112,7 @@
 }
 
 .dash-username {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.85rem;
     color: var(--text-secondary);
     max-width: 120px;
@@ -143,7 +143,7 @@
 }
 
 .dash-menu-email {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.78rem;
     color: var(--text-muted);
     padding: 0.3rem 0.5rem 0.6rem;
@@ -158,7 +158,7 @@
     border: 1px solid rgba(248, 113, 113, 0.18);
     border-radius: 10px;
     padding: 0.55rem 0.75rem;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.875rem;
     color: var(--red);
     cursor: pointer;
@@ -209,7 +209,7 @@
     display: flex;
     align-items: center;
     gap: 0.4rem;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.72rem;
     color: var(--text-muted);
 }

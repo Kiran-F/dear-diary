@@ -72,7 +72,7 @@
 }
 
 .auth-title {
-  font-family: 'CF Jack Story', 'Playfair Display', serif;
+  font-family: Arial, sans-serif;
   font-size: 2rem;
   font-weight: 600;
   background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
@@ -83,7 +83,7 @@
 }
 
 .auth-subtitle {
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.85rem;
   color: var(--text-muted);
   margin: 0;
@@ -97,7 +97,7 @@
 }
 
 .auth-heading {
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--text-primary);
@@ -109,7 +109,7 @@
   border: 1px solid rgba(248, 113, 113, 0.25);
   border-radius: 10px;
   padding: 0.65rem 1rem;
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.85rem;
   color: var(--red);
 }
@@ -121,7 +121,7 @@
 }
 
 .auth-field label {
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -134,7 +134,7 @@
   border: 1px solid var(--input-border);
   border-radius: 12px;
   padding: 0.75rem 1rem;
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.95rem;
   color: var(--input-text);
   outline: none;
@@ -155,7 +155,7 @@
   border: none;
   border-radius: 12px;
   padding: 0.85rem 1.5rem;
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 1rem;
   font-weight: 600;
   color: var(--btn-text);
@@ -196,7 +196,7 @@
 }
 
 .auth-switch {
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.875rem;
   color: var(--text-muted);
   text-align: center;
@@ -219,7 +219,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 0.82rem;
   color: var(--text-muted);
   text-decoration: none;

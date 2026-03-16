@@ -36,11 +36,11 @@
 
 .landing-brand-icon {
     font-size: 1.5rem;
-    filter: drop-shadow(0 0 10px rgba(20, 184, 166, 0.5));
+    filter: drop-shadow(0 0 10px var(--teal-shadow));
 }
 
 .landing-brand-name {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: 1.3rem;
     font-weight: 600;
     background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-mid) 100%);
@@ -78,7 +78,7 @@
 
 /* Nav Links */
 .nav-link-login {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.9rem;
     font-weight: 500;
     color: var(--text-secondary);
@@ -97,7 +97,7 @@
 }
 
 .nav-link-signup {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--btn-text);
@@ -161,7 +161,7 @@
 
 .hero-badge {
     display: inline-block;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.82rem;
     font-weight: 500;
     color: var(--teal-light);
@@ -174,7 +174,7 @@
 }
 
 .hero-title {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: clamp(2.5rem, 6vw, 4rem);
     font-weight: 600;
     line-height: 1.15;
@@ -190,7 +190,7 @@
 }
 
 .hero-subtitle {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 1.05rem;
     line-height: 1.75;
     color: var(--text-secondary);
@@ -209,7 +209,7 @@
 }
 
 .cta-primary {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 1rem;
     font-weight: 600;
     color: var(--btn-text);
@@ -227,7 +227,7 @@
 }
 
 .cta-secondary {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 1rem;
     font-weight: 500;
     color: var(--teal-light);
@@ -271,7 +271,7 @@
     border-color: var(--teal-border);
     background: var(--card-bg-hover);
     transform: translateY(-4px);
-    box-shadow: 0 12px 36px rgba(20, 184, 166, 0.1);
+    box-shadow: 0 12px 36px var(--teal-shadow);
 }
 
 .feature-icon {
@@ -281,7 +281,7 @@
 }
 
 .feature-card h3 {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 1rem;
     font-weight: 600;
     color: var(--text-primary);
@@ -289,7 +289,7 @@
 }
 
 .feature-card p {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.875rem;
     color: var(--text-secondary);
     line-height: 1.6;
@@ -300,7 +300,7 @@
 .landing-footer {
     text-align: center;
     padding: 1.5rem;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.82rem;
     color: var(--text-muted);
     border-top: 1px solid var(--border-color);

@@ -21,7 +21,7 @@
 }
 
 .cal-month-label {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: 1.05rem;
     font-weight: 600;
     background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
@@ -60,7 +60,7 @@
 }
 
 .cal-day-name {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.68rem;
     font-weight: 600;
     color: var(--text-muted);
@@ -100,7 +100,7 @@
 }
 
 .cal-day-num {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.8rem;
     font-weight: 500;
     color: var(--text-primary);

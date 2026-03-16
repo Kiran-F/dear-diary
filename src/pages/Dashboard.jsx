@@ -3,6 +3,7 @@ import { getAllEntryDates } from "../utils/localStorageDB";
 import { useTheme } from "../contexts/ThemeContext";
 import Calendar from "../components/Calendar";
 import DiaryPanel from "../components/DiaryPanel";
+import ColorPicker from "../components/ColorPicker";
 import "./Dashboard.css";
 
 export default function Dashboard() {
@@ -37,6 +38,7 @@ export default function Dashboard() {
         </div>
 
         <div className="dash-header-right">
+          <ColorPicker />
           <button
             className="dash-theme-toggle"
             onClick={toggleTheme}

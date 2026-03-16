@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useTheme } from "../contexts/ThemeContext";
+import ColorPicker from "../components/ColorPicker";
 import "./Landing.css";
 
 export default function Landing() {
@@ -15,6 +16,7 @@ export default function Landing() {
           <span className="landing-brand-name">Dear Diary</span>
         </div>
         <div className="landing-nav-actions">
+          <ColorPicker />
           <button
             className="theme-toggle"
             onClick={toggleTheme}

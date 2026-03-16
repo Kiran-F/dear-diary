@@ -2,8 +2,7 @@
    GLOBAL STYLES — Dear Diary (Teal Theme)
    ============================================= */
 
-@import url('https://fonts.cdnfonts.com/css/cf-jack-story');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+/* Using system font: Arial */
 
 *,
 *::before,
@@ -93,6 +92,102 @@
 }
 
 /* ============================================
+   ACCENT COLOR OVERRIDES
+   These override the --teal-* variables so the
+   entire app recolors based on chosen accent.
+   ============================================ */
+
+[data-accent="purple"] {
+  --teal-light:        #c4b5fd;
+  --teal-mid:          #8b5cf6;
+  --teal-dark:         #7c3aed;
+  --teal-subtle:       rgba(139, 92, 246, 0.1);
+  --teal-subtle-hover: rgba(139, 92, 246, 0.16);
+  --teal-border:       rgba(139, 92, 246, 0.35);
+  --teal-shadow:       rgba(139, 92, 246, 0.3);
+}
+[data-theme="light"][data-accent="purple"] {
+  --teal-light:    #7c3aed;
+  --teal-mid:      #8b5cf6;
+  --teal-dark:     #6d28d9;
+  --bg-primary:    #faf5ff;
+  --bg-secondary:  #f3e8ff;
+  --nav-bg:        rgba(250, 245, 255, 0.9);
+}
+
+[data-accent="orange"] {
+  --teal-light:        #fed7aa;
+  --teal-mid:          #f97316;
+  --teal-dark:         #ea580c;
+  --teal-subtle:       rgba(249, 115, 22, 0.1);
+  --teal-subtle-hover: rgba(249, 115, 22, 0.16);
+  --teal-border:       rgba(249, 115, 22, 0.35);
+  --teal-shadow:       rgba(249, 115, 22, 0.3);
+}
+[data-theme="light"][data-accent="orange"] {
+  --teal-light:    #ea580c;
+  --teal-mid:      #f97316;
+  --teal-dark:     #c2410c;
+  --bg-primary:    #fff7ed;
+  --bg-secondary:  #ffedd5;
+  --nav-bg:        rgba(255, 247, 237, 0.9);
+}
+
+[data-accent="blue"] {
+  --teal-light:        #93c5fd;
+  --teal-mid:          #3b82f6;
+  --teal-dark:         #2563eb;
+  --teal-subtle:       rgba(59, 130, 246, 0.1);
+  --teal-subtle-hover: rgba(59, 130, 246, 0.16);
+  --teal-border:       rgba(59, 130, 246, 0.35);
+  --teal-shadow:       rgba(59, 130, 246, 0.3);
+}
+[data-theme="light"][data-accent="blue"] {
+  --teal-light:    #1d4ed8;
+  --teal-mid:      #3b82f6;
+  --teal-dark:     #1e40af;
+  --bg-primary:    #eff6ff;
+  --bg-secondary:  #dbeafe;
+  --nav-bg:        rgba(239, 246, 255, 0.9);
+}
+
+[data-accent="pink"] {
+  --teal-light:        #f9a8d4;
+  --teal-mid:          #ec4899;
+  --teal-dark:         #db2777;
+  --teal-subtle:       rgba(236, 72, 153, 0.1);
+  --teal-subtle-hover: rgba(236, 72, 153, 0.16);
+  --teal-border:       rgba(236, 72, 153, 0.35);
+  --teal-shadow:       rgba(236, 72, 153, 0.3);
+}
+[data-theme="light"][data-accent="pink"] {
+  --teal-light:    #db2777;
+  --teal-mid:      #ec4899;
+  --teal-dark:     #be185d;
+  --bg-primary:    #fdf2f8;
+  --bg-secondary:  #fce7f3;
+  --nav-bg:        rgba(253, 242, 248, 0.9);
+}
+
+[data-accent="green"] {
+  --teal-light:        #86efac;
+  --teal-mid:          #22c55e;
+  --teal-dark:         #16a34a;
+  --teal-subtle:       rgba(34, 197, 94, 0.1);
+  --teal-subtle-hover: rgba(34, 197, 94, 0.16);
+  --teal-border:       rgba(34, 197, 94, 0.35);
+  --teal-shadow:       rgba(34, 197, 94, 0.3);
+}
+[data-theme="light"][data-accent="green"] {
+  --teal-light:    #16a34a;
+  --teal-mid:      #22c55e;
+  --teal-dark:     #15803d;
+  --bg-primary:    #f0fdf4;
+  --bg-secondary:  #dcfce7;
+  --nav-bg:        rgba(240, 253, 244, 0.9);
+}
+
+/* ============================================
    BASE STYLES
    ============================================ */
 
@@ -104,7 +199,7 @@ html {
 }
 
 body {
-  font-family: 'CF Jack Story', 'Inter', sans-serif;
+  font-family: Arial, sans-serif;
   background: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.6;

@@ -18,7 +18,7 @@
 }
 
 .todo-progress-text {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.8rem;
     color: var(--text-muted);
 }
@@ -48,7 +48,7 @@
     border: 1px solid var(--input-border);
     border-radius: 12px;
     padding: 0.65rem 1rem;
-    font-family: 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.9rem;
     color: var(--input-text);
     outline: none;
@@ -85,7 +85,7 @@
 }
 
 .todo-loading {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.85rem;
     color: var(--text-muted);
     text-align: center;
@@ -107,7 +107,7 @@
 }
 
 .todo-empty p {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.875rem;
     color: var(--text-muted);
     margin: 0;
@@ -183,7 +183,7 @@
 
 .todo-text {
     flex: 1;
-    font-family: 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.9rem;
     color: var(--text-primary);
     transition: text-decoration 0.2s;

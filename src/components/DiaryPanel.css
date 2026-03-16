@@ -31,14 +31,14 @@
 }
 
 .diary-empty-state h3 {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: 1.4rem;
     color: var(--text-secondary);
     margin: 0 0 0.5rem;
 }
 
 .diary-empty-state p {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.9rem;
     color: var(--text-muted);
     margin: 0;
@@ -55,7 +55,7 @@
 }
 
 .diary-date-label {
-    font-family: 'CF Jack Story', 'Playfair Display', serif;
+    font-family: Arial, sans-serif;
     font-size: 1.05rem;
     font-weight: 600;
     background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-dark) 100%);
@@ -65,7 +65,7 @@
 }
 
 .diary-save-status {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.78rem;
     min-width: 60px;
     text-align: right;
@@ -105,7 +105,7 @@
     border: none;
     border-bottom: 2px solid transparent;
     padding: 0.5rem 1rem;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.875rem;
     font-weight: 500;
     color: var(--text-muted);
@@ -146,7 +146,7 @@
     border: 1px solid var(--input-border);
     border-radius: 16px;
     padding: 1.25rem;
-    font-family: 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.965rem;
     line-height: 1.75;
     color: var(--input-text);

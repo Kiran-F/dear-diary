@@ -16,7 +16,7 @@
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 0.45rem 1rem 0.45rem 0.75rem;
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.8rem;
     font-weight: 500;
     color: var(--text-secondary);
@@ -72,14 +72,14 @@
 }
 
 .voice-status {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.78rem;
     color: var(--teal-light);
     animation: fadeIn 0.3s ease;
 }
 
 .voice-unsupported {
-    font-family: 'CF Jack Story', 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 0.78rem;
     color: var(--text-muted);
     padding: 0.4rem 0.75rem;
